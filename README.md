@@ -3,11 +3,12 @@
 [![Website](https://img.shields.io/badge/Website-Benchmark-315b8a?style=flat&logo=githubpages&logoColor=white)](https://kcbtheone.github.io/SplatAtlas/)
 [![Hugging Face Data](https://img.shields.io/badge/Hugging_Face-Core_data-ffd21e?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/datasets/KCBtheone/splatatlas-core)
 [![Hugging Face Run Archives](https://img.shields.io/badge/Hugging_Face-Run_archives-ffd21e?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/datasets/KCBtheone/splatatlas-runs)
-[![Paper: Draft, not the official version](https://img.shields.io/badge/Paper-Draft-b31b1b?style=flat)](https://kcbtheone.github.io/SplatAtlas/SplatAtlas.pdf)
+
+[Paper (arXiv preprint)](https://arxiv.org/abs/2612.03433)
 
 SplatAtlas provides a compact, table-based view of scene-level image-quality and geometry results for 3D Gaussian Splatting. Browse results by dataset or method, and select a method or value to inspect the underlying scenes.
 
-The image-quality table follows Appendix A.1, Table 4 of the current manuscript: **30 methods × 31 shared scenes**. Its 930 scene records provide PSNR, SSIM, and LPIPS-VGG, with scene-equal dataset means. Saved checkpoint stages and the evaluated configuration repairs are retained in the downloadable records and method details.
+The image-quality table follows Appendix A.1, Table 4 of the arXiv preprint: **30 methods × 31 shared scenes**. Its 930 scene records provide PSNR, SSIM, and LPIPS-VGG, with scene-equal dataset means. Saved checkpoint stages and the evaluated configuration repairs are retained in the downloadable records and method details.
 
 ## Data availability
 
@@ -19,8 +20,6 @@ The image-quality table follows Appendix A.1, Table 4 of the current manuscript:
 **SplatAtlasVol geometry evaluation is complete as of October 18, 2026.** All 308 selected method-scene records are project-evaluated: Tanks & Temples has 14 methods × 7 scenes (98/98), and DTU has 14 methods × 15 scans (210/210). F-score, precision, recall, accuracy, completeness, and CD are included; no published-paper values are used as placeholders.
 
 The completed tables and per-cell provenance are available on the website and in this repository. Training, mesh readout, and alignment protocols remain method-specific; completion does not establish a uniform-training or strict original-paper reproduction. Full SplatAtlasVol run archives will be linked here when publicly released.
-
-The [manuscript PDF](static/SplatAtlas.pdf) is a draft and is not the official version.
 
 ## Website
 
